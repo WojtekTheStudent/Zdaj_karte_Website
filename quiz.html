@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz – zdaj-karte.pl</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<div id="quiz">
+  <div id="counter"></div>
+  <h2 id="question"></h2>
+
+  <div id="imgBox" style="display:none;">
+    <img id="qImg" src="" style="max-width:300px;margin:20px 0;">
+  </div>
+
+  <div id="options"></div>
+</div>
+
+<script src="quiz.js"></script>
+<div class="quiz-container" id="quiz">
+
+  <div class="quiz-info-bar">
+    <div class="info-box" id="questionCounter">Pytanie: 1 / 20</div>
+    <div class="info-box" id="timeCounter">Czas: 0s</div>
+  </div>
+
+  <div class="progress-bar">
+    <div class="progress" id="progress"></div>
+  </div>
+
+  <div id="question"></div>
+
+  <div id="imgBox" style="text-align:center;">
+    <img id="qImg" style="display:none;">
+  </div>
+
+  <div id="options"></div>
+
+  <button id="nextBtn">Następne pytanie</button>
+
+</div>
+
+<script src="quiz.js"></script>
+
+
+</body>
+</html>
